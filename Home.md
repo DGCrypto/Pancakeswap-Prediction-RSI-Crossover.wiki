@@ -28,13 +28,10 @@ The second lowest subscription is recommended for taapi!
 NPM and node.js is needed to install and run.
 
 
+
+
 Run following in console.
 1.   "npm i taapi web3 graceful-fs dotenv binance-api-node"
 2.   Fill out env file! Save as .env
 3.   Use command "Node RSIPred.js"
 4.   Remember to claim rewards since this is not included in the trial version!
-
-
-
-
-

@@ -1,0 +1,27 @@
+![RSI Prediction Bot](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/IMG_0183.jpg)
+***
+![Console Bet Log](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/RSIPredBotConsole.png)
+
+**# RSI PancakeSwap Prediction Bot**
+
+![Pancake Interface of test!](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/RSIPredPancake.png)
+
+![RSI Prediction Bot Test](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/predbottest.PNG)
+
+Small Sample Prediction Bot Results on first attempt!
+
+![Metamask Options to get privkey for local env file](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/options.PNG)
+
+![Export PrivateKey](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/exportprivkey.PNG)
+
+Place private key in ENV File and Save-as ".env"
+
+[.env file](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/.env.example)
+
+Fill out .env file with web3 http provider link, taapi api key(must purchase), account address, privkey, bet size, rsi time values for fast and slow! Simulates an rsi crossover using a lower time-frame for fast and higher time-frame for slow!
+
+![Taapi](https://github.com/DGCrypto/RSIPancakePredictionBot/blob/main/taapi%20(1).PNG)
+
+The second lowest subscription is recommended for taapi!
+
+
